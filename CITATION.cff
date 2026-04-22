@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "IJMS ovarian cancer MR reproducibility code"
+message: "If you use this repository, please cite the manuscript and the repository release."
+type: software
+authors:
+  - family-names: Hong
+    given-names: Li
+  - family-names: Wang
+    given-names: Xinqi
+  - family-names: Wang
+    given-names: Haoyu
+repository-code: "https://github.com/<your-account>/<your-repo>"
+license: MIT
